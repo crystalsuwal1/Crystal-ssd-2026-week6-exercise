@@ -3,41 +3,31 @@
 **The British College (Leeds Beckett University) · Sudan Pudasaini**
 
 ```
-Progress: [░░░░░░░░░░░░░░░░░░] Step 0 of 3 (Waiting for Issue #1)
+Progress: [██████░░░░░░░░░░░░] Step 1 of 3 (Issue #1 Active)
 ```
 
 ---
 
-> [!IMPORTANT]
-> ### 🏷️ Repository Creation & Naming Convention
-> Before writing any code, create your own copy of this lab repository:
-> 1. Click the green **"Use this template"** ➡️ **"Create a new repository"** button at the top right of this page.
-> 2. **Owner:** Select **`The-British-College-Nepal`** (or your own GitHub account).
-> 3. **Repository Name:** You **MUST** strictly follow this exact naming format:
->    ```text
->    <your-name>-ssd-2026-week6-exercise
->    ```
->    * ✅ **Correct Examples:** `sudan-ssd-2026-week6-exercise`, `crystal-ssd-2026-week6-exercise`, `garima-ssd-2026-week6-exercise`
->    * ❌ **Incorrect Examples:** `week6`, `collections`, `lab6`.
-> 4. **Visibility:** Select **Public** and click **"Create repository"**.
+## 🎯 Current Assignment: Check Your GitHub Issues Tab!
 
----
+Your first engineering ticket (**`[Task 1] Implement NameManager (List & Safe Iterator Removal)`**) has been opened in your repository's **[Issues](../../issues)** tab!
 
-## 🚀 New Workflow This Week: GitHub Issues & Pull Requests!
-
-In previous weeks, your instructions were written directly in this `README.md`. Starting today, you will master the **real-world industry workflow**:
-
-> **GitHub Issue (Task) $\rightarrow$ Feature Branch $\rightarrow$ Code & JUnit Tests $\rightarrow$ Pull Request / Merge to `main` $\rightarrow$ Automated Issue Closure**
-
-### How to Receive Your First Task (Issue #1):
-Clone your new repository and run `./start_exercise.sh` (or manually click **Actions** $\rightarrow$ **SSD Week 6: Issue-Driven Collections Lab** $\rightarrow$ **Run workflow** on GitHub):
-
-```bash
-git clone https://github.com/The-British-College-Nepal/<your-name>-ssd-2026-week6-exercise.git
-cd <your-name>-ssd-2026-week6-exercise
-./start_exercise.sh
-```
-
-Within ~15 seconds, **GitHub Actions will automatically open Issue #1** in your repository's **Issues** tab and update this README!
-
-👉 Go to the **[Issues](../../issues)** tab on GitHub to read your assigned task!
+### Your Workflow for Task 1:
+1. Open the **[Issues](../../issues)** tab and read **Task 1** carefully.
+2. Create a feature branch referencing the issue:
+   ```bash
+   git checkout -b fix/issue-1-name-manager
+   ```
+3. Implement [`src/main/java/collections/NameManager.java`](src/main/java/collections/NameManager.java) and verify locally:
+   ```bash
+   mvn test -Dtest=Step1NameManagerTest
+   ```
+4. Commit with `Closes #1` and push your branch:
+   ```bash
+   git add src/main/java/collections/NameManager.java
+   git commit -m "feat: implement NameManager list and iterator removal (Closes #1)"
+   git push -u origin fix/issue-1-name-manager
+   ```
+   *GitHub Actions will run `Step1NameManagerTest` and comment test feedback directly on your Issue!*
+5. Open a **Pull Request** to `main` on GitHub and merge it (or merge locally into `main` and push `main`).
+6. Once merged to `main`, GitHub Actions will **automatically close Task 1** and **open Task 2**!
